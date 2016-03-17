@@ -5,7 +5,7 @@ We use a hybrid of waterfall and Scrum processes, but this is only because the c
 
 ##Initial Feature List
 
-0.
+ 
 
 ##Initial Planning
 
