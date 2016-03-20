@@ -11,12 +11,14 @@ We use a hybrid of waterfall and Scrum processes, but this is only because the c
 
 ##Risk Management
 
-Risk	Severity	Response
-1	Competitors	High	Work first on new feature
-2	New Technology	Medium	Take an online Mean course
-Build Prototype
-3	New Team	Low	Diversity will help us overcome problems
-Development
+type Risk	 |  Risk    |	Response
+------------ | -------------| -------------
+ ארגוני |  הסמינר יחליט באמצע הפרויקט שהנושא לא בעדיפות | נקבע איתם חוזה 
+אנושי | הגרפיקאית לא תסיים את העיצוב בזמן | נקבע איתה מועדים מדויקים
+טכנולוגיה| השרת עלול לקרוס כי יש יותר מדי משתמשים  | לשרת יהיה אחסון גדול או שנוכל להשתמש בכמה שרתים
+דרישות| לא כל הדרישות יהיו ברורות מראש הואיל והלקוחה הראשית לא מנוסה במערכות ממוחשבות | להציע דרישות בעצמנו.
+  
+ 
 
 ##Tools
 
