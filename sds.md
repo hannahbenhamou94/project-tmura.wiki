@@ -5,10 +5,10 @@
 
 #Related Documentation
 
-1.Risk Management
-2.user manual
-3.SDS Review Summary
-3.UML Modeling
+* Risk Management
+* user manual
+* SDS Review Summary
+* UML Modeling
 
 #Deployment Diagrams
 
