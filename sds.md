@@ -5,10 +5,12 @@
 
 #Related Documentation
 
-* Risk Management
-* user manual
-* SDS Review Summary
-* UML Modeling
+
+
+
+- [ Risk Management](https://github.com/hannahbenhamou94/project-tmura/wiki/Inception)
+- [user manual](https://github.com/hannahbenhamou94/project-tmura/wiki/User-Manual)
+- [SDS Review Summary](../../wiki/sds)
 
 #Deployment Diagrams
 
