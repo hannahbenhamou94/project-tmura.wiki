@@ -10,5 +10,5 @@ We estimated the time for each task by days (according to our assessment, there 
 We divided the tasks into 1-4 iterations, and each iteration according to priorities.
 
 
-![iteration](https://drive.google.com/drive/my-drive)
+![iter](https://drive.google.com/drive/my-drive)
   
