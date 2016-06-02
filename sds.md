@@ -31,7 +31,7 @@ main ability	 | description  |	Risk
 - [SDS Review Summary](../../wiki/sds)
 
 #Deployment Diagrams
-![deployment diagram](https://github.com/hannahbenhamou94/project-tmura/commit/8e3753c919bdb4a262ea9922ff6fba96415cc927)
+![deployment diagram](https://raw.githubusercontent.com/hannahbenhamou94/project-tmura/8e3753c919bdb4a262ea9922ff6fba96415cc927/deployment%20diagram.png)
 #CRC Cards & Class Diagrams
 
 #Behaviour : Sequence and/or State Diagrams
