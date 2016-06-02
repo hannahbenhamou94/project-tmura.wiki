@@ -32,7 +32,6 @@ main ability	 | description  |	Risk
 
 #Deployment Diagrams
 [deployment diagram](https://drive.google.com/open?id=0B02ycGLTlUM5TEVOX1JWTGZmSS1sOXdVWVVzSG4tOHFjLURn)
-![deployment diagram](https://drive.google.com/open?id=0B02ycGLTlUM5TEVOX1JWTGZmSS1sOXdVWVVzSG4tOHFjLURn)
 #CRC Cards & Class Diagrams
 
 #Behaviour : Sequence and/or State Diagrams
