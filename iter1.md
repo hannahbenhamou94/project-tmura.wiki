@@ -6,15 +6,12 @@
  we show impression and "taste" how the project  designed, built and used:
 * we show the login to site.
 * we show part of the page of site
-*and we show the db of project.
+*and we show the db of project.<br>
  Finaly, we decided whith hadar how we need to continue.
 
 
 ###Information about the tasks:
 [huboard](https://huboard.com/hannahbenhamou94/project-tmura#/milestones)<br>
-[Issues]()<br>
-
-
 
 
 
