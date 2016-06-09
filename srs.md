@@ -1,22 +1,22 @@
 #SRS - Software Requirements Specification
 
-##Prototype & Risk Status
+#Prototype & Risk Status
 
-##SRS-Review-Summary
+#SRS-Review-Summary
 
-##SRS External Document:
+#SRS External Document:
 
-##link
+#link
 
-##Introduction
+#Introduction
 
-##Goal
+#Goal
 
-##Scope
+#Scope
 
-##Glossary
+#Glossary
 
-##Overview
+#Overview
 
 ##Use cases
 
