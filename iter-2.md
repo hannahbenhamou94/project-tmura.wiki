@@ -13,7 +13,7 @@ organize the wiki page
 
 
 
-###  Iteration 2 planning:<br>
+###  Iteration 3 planning:<br>
 to finish the work suggest:.<br>
 *to show the work suggest from db.
 *to creat the option ask the expert
