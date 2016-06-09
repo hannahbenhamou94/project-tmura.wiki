@@ -11,5 +11,5 @@ We divided the tasks into 1-4 iterations, and each iteration according to priori
 
 ![iter](https://github.com/hannahbenhamou94/project-tmura/blob/master/Picture1.png)
 
-[Issues Board](https://huboard.com/hannahbenhamou94/project-tmura#/milestones
+[Issues Board](https://huboard.com/hannahbenhamou94/project-tmura#/milestones)
 ##[user manual](https://github.com/hannahbenhamou94/project-tmura/wiki/User-Manual)
